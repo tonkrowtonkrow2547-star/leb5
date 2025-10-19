@@ -1,3 +1,9 @@
+commit 24d265d44b379c82d2bc3bd104f1971b361b80cd
+Author: Rin <you@example.com>
+Date:   Sun Oct 19 17:39:05 2025 +0700
+
+    เพิ่มไฟล์ git log
+
 commit 65bb89be2c49214f5f24a14da8b265642000a9fb
 Author: Rin <you@example.com>
 Date:   Sun Oct 19 17:37:21 2025 +0700
